@@ -23,7 +23,6 @@ for<br>
 * [Team 202's.](https://asu-egr304-2026-f-202.github.io/ASU-EGR304-2026-F-202/) Weather Gadget is an embedded system designed to collect environmental measurements and present them through a simple user interface. Separate sensor boards provide air pressure (hPa), light intensity (lux), and day/night status, while the LCD display board provides a central location for viewing their readings.
 
 * My subsystem uses a PIC18F57Q43 Curiosity Nano to communicate with the three sensor boards through UART connections and control a character LCD. The intended interface displays one sensor reading at a time, with each button press selecting the next reading. This design connects the team’s individual sensing subsystems into a device that allows users to access the collected information.
-* Add context that ties into the link to your 
 
 
 ### My Contribution
