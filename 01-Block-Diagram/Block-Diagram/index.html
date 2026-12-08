@@ -334,6 +334,46 @@
     
     
       <li class="md-tabs__item">
+        <a href="../../07-Hardware-V2/Hardware-V2/" class="md-tabs__link">
+          
+  
+    
+  
+  07 Hardware V2
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../08-Resources/Resources/" class="md-tabs__link">
+          
+  
+    
+  
+  08 Resources
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
         <a href="../../Appendix/" class="md-tabs__link">
           
   
@@ -788,6 +828,98 @@
     
       
         
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../07-Hardware-V2/Hardware-V2/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    07 Hardware V2
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../08-Resources/Resources/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    08 Resources
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
           
         
       
@@ -902,10 +1034,40 @@
   <h1>Individal Block Diagram</h1>
 
 <h2 id="overview">Overview</h2>
-<p>This block diagram demonstraights the boards: isolated power regions, LCD integration, external team connectors, and 9V power supply. </p>
+<p>This block diagram shows the display board’s power path, LCD integration, external team connectors, and 9 V power supply.</p>
 <h2 id="block-diagram">Block Diagram</h2>
-<p>Showing an example of how to import a screenshot of the block diagram created outside of git and brought into a page.</p>
-<p><img alt="Boward BlockDiagram.png" src="../Boward_BlockDiagram.png" /></p>
+<p><img alt="Final display subsystem block diagram" src="../Display-Block-Diagram.png" /></p>
+<table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Implementation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Receive three independent readings</td>
+<td>J1/UART1 receives pressure, J2/UART3 receives light, and J3/UART4 receives day/night.</td>
+</tr>
+<tr>
+<td>Display one value at a time</td>
+<td>The PIC writes the selected reading and unit to DS1.</td>
+</tr>
+<tr>
+<td>Select a reading with a button</td>
+<td>SW1 and the U3 conditioning circuit feed RB0. Each qualified press advances to the next screen.</td>
+</tr>
+<tr>
+<td>Identify a missing or stale reading</td>
+<td>D4 lights if the selected input has no valid reading or its reading is at least five seconds old.</td>
+</tr>
+<tr>
+<td>Power the subsystem from a wall adapter</td>
+<td>The 9 V source enters J4, passes through F1 and D1, and is regulated to 5 V by U2.</td>
+</tr>
+</tbody>
+</table>
+<p><a href="../Display-Block-Diagram.pdf">Zoomable PDF</a> · <a href="../Display-Block-Diagram-Source.zip">Editable diagram source ZIP</a></p>
 
 
 

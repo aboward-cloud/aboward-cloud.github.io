@@ -15,7 +15,7 @@
         <link rel="prev" href="../../05-Power-Budget/Power-Budget/">
       
       
-        <link rel="next" href="../../Appendix/">
+        <link rel="next" href="../../07-Hardware-V2/Hardware-V2/">
       
       
       <link rel="icon" href="../../static/logo304.png">
@@ -327,6 +327,46 @@
     
   
   06 PCB Design
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../07-Hardware-V2/Hardware-V2/" class="md-tabs__link">
+          
+  
+    
+  
+  07 Hardware V2
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../08-Resources/Resources/" class="md-tabs__link">
+          
+  
+    
+  
+  08 Resources
 
         </a>
       </li>
@@ -794,18 +834,42 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#downloads" class="md-nav__link">
+  <a href="#fabricated-board" class="md-nav__link">
     <span class="md-ellipsis">
-      Downloads
+      Fabricated board
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Fabricated board">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#assembled-front" class="md-nav__link">
+    <span class="md-ellipsis">
+      Assembled front
     </span>
   </a>
   
 </li>
+        
+          <li class="md-nav__item">
+  <a href="#remaining-photos" class="md-nav__link">
+    <span class="md-ellipsis">
+      Remaining photos
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
-  <a href="#verification" class="md-nav__link">
+  <a href="#downloads" class="md-nav__link">
     <span class="md-ellipsis">
-      Verification
+      Downloads
     </span>
   </a>
   
@@ -822,6 +886,98 @@
             
           </ul>
         </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../07-Hardware-V2/Hardware-V2/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    07 Hardware V2
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../08-Resources/Resources/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    08 Resources
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
       
     </li>
   
@@ -950,18 +1106,42 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#downloads" class="md-nav__link">
+  <a href="#fabricated-board" class="md-nav__link">
     <span class="md-ellipsis">
-      Downloads
+      Fabricated board
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Fabricated board">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#assembled-front" class="md-nav__link">
+    <span class="md-ellipsis">
+      Assembled front
     </span>
   </a>
   
 </li>
+        
+          <li class="md-nav__item">
+  <a href="#remaining-photos" class="md-nav__link">
+    <span class="md-ellipsis">
+      Remaining photos
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
         <li class="md-nav__item">
-  <a href="#verification" class="md-nav__link">
+  <a href="#downloads" class="md-nav__link">
     <span class="md-ellipsis">
-      Verification
+      Downloads
     </span>
   </a>
   
@@ -994,42 +1174,25 @@
 
 <h2 id="overview">Overview</h2>
 <p><strong>Zander Boward | Team 202 Weather Gadget | Revision L.1</strong></p>
-<p>The LCD display subsystem uses a 95 × 90 mm, two-layer PCB. A PIC18F57Q43 Curiosity Nano connects to the pressure, light, and humidity sensor boards over UART. The PCB carries the display control and power circuitry, and the LCD connects through a removable harness at J6 and J7. A pushbutton selects which sensor reading to display.</p>
+<p>The LCD display subsystem uses a 95 × 90 mm, two-layer PCB. A PIC18F57Q43 Curiosity Nano connects to the pressure, light, and day/night sensor boards over UART. The PCB carries the display control and power circuitry, and the LCD connects through a removable harness at J6 and J7. A pushbutton selects which sensor reading to display.</p>
 <p>The board uses ground pours on both copper layers and 40 mil power traces. Four unplated mounting holes secure the board, and 30 labeled test points provide access for bring-up and debugging. See the <a href="../../04-Schematic/schematic/">schematic</a> for the circuit and connector pin assignments.</p>
 <h2 id="pcb-layout">PCB layout</h2>
 <h3 id="front">Front</h3>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Revision-L-PCB-Front.png" data-desc-position="bottom"><img alt="Front layout showing component placement, top copper, silkscreen, and the board outline" src="../Revision-L-PCB-Front.png"></a></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Display-PCB-Front.png" data-desc-position="bottom"><img alt="Front copper, silkscreen, and board outline" src="../Display-PCB-Front.png"></a></p>
 <h3 id="back">Back</h3>
-<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Revision-L-PCB-Back.png" data-desc-position="bottom"><img alt="Back layout showing bottom copper, silkscreen, and the board outline as viewed from the back" src="../Revision-L-PCB-Back.png"></a></p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Display-PCB-Back.png" data-desc-position="bottom"><img alt="Back copper, silkscreen, and board outline" src="../Display-PCB-Back.png"></a></p>
+<h2 id="fabricated-board">Fabricated board</h2>
+<h3 id="assembled-front">Assembled front</h3>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../Boward-PCB-Assembled-Front.jpg" data-desc-position="bottom"><img alt="Assembled PCB from the component side, powered on during LCD checkout" src="../Boward-PCB-Assembled-Front.jpg"></a></p>
+<p>The LCD is running the standalone button checkout in this photo. The final demonstration used the <a href="../../08-Resources/Resources/">sensor display firmware</a>. I installed standard pin headers at J1–J3, J6, and J7 and repaired the damaged D3 pad with a jumper to R9.</p>
+<h3 id="remaining-photos">Remaining photos</h3>
+<p>The bare front, bare back, and assembled back photos are pending.</p>
 <h2 id="downloads">Downloads</h2>
-<table>
-<thead>
-<tr>
-<th>File</th>
-<th>Contents</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a href="../Revision-L-PCB-Views.pdf">PCB layout PDF</a></td>
-<td>Front and back views in one document</td>
-</tr>
-<tr>
-<td><a href="../Boward-Revision-L.1-KiCad.zip">Editable KiCad project ZIP</a></td>
-<td>Schematic, PCB, project settings, and custom libraries. Extract and open <code>Revision-L.kicad_pro</code> in KiCad 10.</td>
-</tr>
-<tr>
-<td><a href="../ZanderBoward202.zip">Gerber and drill ZIP</a></td>
-<td>Fabrication files for both copper layers, solder mask, silkscreen, and board outline, with separate plated and unplated drill files</td>
-</tr>
-<tr>
-<td><a href="../Revision-L-DRC-Screenshot.pdf">KiCad DRC confirmation</a></td>
-<td>The full PCB and Design Rules Checker results in one screenshot</td>
-</tr>
-</tbody>
-</table>
-<h2 id="verification">Verification</h2>
-<p>KiCad reported zero design rule errors and zero unconnected items. The four courtyard warnings refer to the unplated mounting holes H1–H4. A separate schematic parity check found zero mismatches. The Gerber archive above is the same one checked in JLCDFM.</p>
+<ul>
+<li><a href="../Display-KiCad.zip">Editable KiCad project ZIP</a></li>
+<li><a href="../Revision-L-DRC-Screenshot.pdf">KiCad DRC confirmation for the released board</a></li>
+<li><a href="../ZanderBoward202.zip">Submitted Gerber and drill ZIP</a></li>
+</ul>
 
 
 
@@ -1085,13 +1248,13 @@
         
         
           
-          <a href="../../Appendix/" class="md-footer__link md-footer__link--next" aria-label="Next: Appendix - Main Page">
+          <a href="../../07-Hardware-V2/Hardware-V2/" class="md-footer__link md-footer__link--next" aria-label="Next: Hardware V2.0">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Next
               </span>
               <div class="md-ellipsis">
-                Appendix - Main Page
+                Hardware V2.0
               </div>
             </div>
             <div class="md-footer__button md-icon">

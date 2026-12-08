@@ -334,6 +334,46 @@
     
     
       <li class="md-tabs__item">
+        <a href="../../07-Hardware-V2/Hardware-V2/" class="md-tabs__link">
+          
+  
+    
+  
+  07 Hardware V2
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../08-Resources/Resources/" class="md-tabs__link">
+          
+  
+    
+  
+  08 Resources
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
         <a href="../../Appendix/" class="md-tabs__link">
           
   
@@ -708,18 +748,18 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#conclusions" class="md-nav__link">
+  <a href="#estimated-5-v-demand" class="md-nav__link">
     <span class="md-ellipsis">
-      Conclusions
+      Estimated 5 V demand
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#resouces" class="md-nav__link">
+  <a href="#conclusions" class="md-nav__link">
     <span class="md-ellipsis">
-      Resouces
+      Conclusions
     </span>
   </a>
   
@@ -773,6 +813,98 @@
   
   <span class="md-ellipsis">
     06 PCB Design
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../07-Hardware-V2/Hardware-V2/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    07 Hardware V2
+  </span>
+  
+
+      
+        <span class="md-nav__icon md-icon"></span>
+      
+    </a>
+  
+
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+      
+    
+    
+      
+      
+    
+    
+      
+        
+        
+      
+    
+    <li class="md-nav__item md-nav__item--pruned md-nav__item--nested">
+      
+        
+  
+  
+    <a href="../../08-Resources/Resources/" class="md-nav__link">
+      
+  
+  <span class="md-ellipsis">
+    08 Resources
   </span>
   
 
@@ -877,18 +1009,18 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#conclusions" class="md-nav__link">
+  <a href="#estimated-5-v-demand" class="md-nav__link">
     <span class="md-ellipsis">
-      Conclusions
+      Estimated 5 V demand
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#resouces" class="md-nav__link">
+  <a href="#conclusions" class="md-nav__link">
     <span class="md-ellipsis">
-      Resouces
+      Conclusions
     </span>
   </a>
   
@@ -920,14 +1052,59 @@
   <h1>Power Budget</h1>
 
 <h2 id="overview">Overview</h2>
-<p>A power budget ensures that a systems power supply and voltage regulators are qualified to power everything on the board. This is accomplished by calculating the power requirments of each component and comparing said requirments to the power supply.    </p>
-<p><img alt="Power budget page 1" src="../1.png" /></p>
-<p><img alt="Power budget page 2" src="../2.png" /></p>
-<p><img alt="Power budget page 3" src="../3.png" /></p>
+<p>A power budget ensures that a systems power supply and voltage regulators are qualified to power everything on the board. This is accomplished by calculating the power requirments of each component and comparing said requirments to the power supply.</p>
+<p>The 9 V, 1 A wall adapter supplies the display subsystem through J4. F1 protects the input, D1 provides reverse-polarity protection, and U2 regulates the supply to 5 V. F2 protects the regulated output. Each sensor board has its own supply.</p>
+<p><a href="../Display-Power-Budget.xlsx">Download the course-template power budget</a></p>
+<h2 id="estimated-5-v-demand">Estimated 5 V demand</h2>
+<table>
+<thead>
+<tr>
+<th>Load</th>
+<th style="text-align: right;">Typical estimate</th>
+<th style="text-align: right;">High estimate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Curiosity Nano target</td>
+<td style="text-align: right;">15 mA</td>
+<td style="text-align: right;">50 mA</td>
+</tr>
+<tr>
+<td>LCD logic</td>
+<td style="text-align: right;">1.5 mA</td>
+<td style="text-align: right;">2.5 mA</td>
+</tr>
+<tr>
+<td>LCD backlight</td>
+<td style="text-align: right;">20 mA</td>
+<td style="text-align: right;">25 mA</td>
+</tr>
+<tr>
+<td>U3 and button bias</td>
+<td style="text-align: right;">0.1 mA</td>
+<td style="text-align: right;">1 mA</td>
+</tr>
+<tr>
+<td>5 V indicators and LCD contrast</td>
+<td style="text-align: right;">1.4 mA</td>
+<td style="text-align: right;">9 mA</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td style="text-align: right;"><strong>38 mA</strong></td>
+<td style="text-align: right;"><strong>87.5 mA</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The LCD datasheet lists 1.5 mA typical and 2.5 mA maximum for logic at 5 V and 25 °C, and 20 mA typical for the backlight. I used 25 mA as a backlight allowance. The Nano entries are planning allowances for the target running at 64 MHz. The indicator estimate allows for simultaneous loads, including D4. The other board currents are estimates based on the schematic and conservative allowances. <a href="https://newhavendisplay.com/content/specs/NHD-0216K1Z-FSW-FBW-L.pdf">LCD datasheet</a> · <a href="https://ww1.microchip.com/downloads/en/DeviceDoc/PIC18F57Q43-Curiosity-Nano-HW-UserGuide-DS40002186B.pdf">Nano user guide</a></p>
 <h2 id="conclusions">Conclusions</h2>
-<p>The selected power supply and regulators provide sufficient current with a 25% safety margin, based on the preliminary estimates.</p>
-<h2 id="resouces">Resouces</h2>
-<p>The power budget as a PDF download is available <a href="../boward-power-budget.pdf"><em>here</em></a>, and a Microsoft Excel Sheet <a href="../boward-power-budget.xlsx"><em>here</em></a>.</p>
+<ul>
+<li><strong>5 V rail</strong>. The 87.5 mA high estimate becomes 109.4 mA with a 25% reserve. This is below the 500 mA F2 rating and the regulator’s 1.5 A datasheet rating. Regulator capacity depends on cooling and operating conditions.</li>
+<li><strong>9 V input</strong>. Adding 10 mA for regulator ground current and 2 mA for D2 gives a 99.5 mA high input estimate. With reserve, the input requirement is 124.4 mA, about 1.12 W at 9 V. This is below the 250 mA F1 rating and leaves about 876 mA of rated adapter capacity.</li>
+<li><strong>Regulator heat</strong>. At 87.5 mA, the 9 V to 5 V drop gives about 0.35 W of pass-element dissipation before the drop across D1. Including the ground-current allowance gives approximately 0.44 W before D1. The estimate supports the regulator choice and gives a value to check during thermal testing. <a href="https://www.ti.com/lit/ds/symlink/lm1086.pdf">LM1086 datasheet</a></li>
+</ul>
+<p>The budget supports the selected supply and fuse ratings for the estimated operating load. These calculations describe steady-state demand. Startup and regulator temperature would need bench checks. Battery life is inapplicable because the subsystem is wall-powered.</p>
 
 
 
