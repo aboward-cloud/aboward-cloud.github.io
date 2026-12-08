@@ -1,6 +1,15 @@
-# Block Diagram
+---
+title: Individal Block Diagram
+glightbox: false
+tags:
+- tag1
+- tag2
+---
 
-A 9 V wall adapter feeds the board through J4. U2 produces the 5 V supply for the Curiosity Nano, LCD, and button conditioning circuit. J1 through J3 carry UART signals and ground. Each sensor board has its own power supply.
+## Overview
+This block diagram shows the display board’s power path, LCD integration, external team connectors, and 9 V power supply.
+
+## Block Diagram
 
 ![Final display subsystem block diagram](Display-Block-Diagram.png)
 

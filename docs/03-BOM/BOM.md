@@ -1,4 +1,10 @@
-# Bill of Materials
+---
+title: Bill of Materials — Revision L.1
+---
+
+# Bill of Materials — Revision L.1
+
+Alexander Boward | Team 202 Weather Gadget
 
 The table covers the assembled display subsystem. The workbook uses the course BOM template, with quoted prices and quantities from the submitted DigiKey request. Lab and course parts are identified separately. The submitted order totaled $48.57 before tax and shipping, including spares.
 

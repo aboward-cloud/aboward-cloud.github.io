@@ -1,4 +1,10 @@
-# Power Budget
+---
+title: Power Budget
+glightbox: false
+---
+
+## Overview
+A power budget ensures that a systems power supply and voltage regulators are qualified to power everything on the board. This is accomplished by calculating the power requirments of each component and comparing said requirments to the power supply.
 
 The 9 V, 1 A wall adapter supplies the display subsystem through J4. F1 protects the input, D1 provides reverse-polarity protection, and U2 regulates the supply to 5 V. F2 protects the regulated output. Each sensor board has its own supply.
 
@@ -17,7 +23,7 @@ The 9 V, 1 A wall adapter supplies the display subsystem through J4. F1 protects
 
 The LCD datasheet lists 1.5 mA typical and 2.5 mA maximum for logic at 5 V and 25 °C, and 20 mA typical for the backlight. I used 25 mA as a backlight allowance. The Nano entries are planning allowances for the target running at 64 MHz. The indicator estimate allows for simultaneous loads, including D4. The other board currents are estimates based on the schematic and conservative allowances. [LCD datasheet](https://newhavendisplay.com/content/specs/NHD-0216K1Z-FSW-FBW-L.pdf) · [Nano user guide](https://ww1.microchip.com/downloads/en/DeviceDoc/PIC18F57Q43-Curiosity-Nano-HW-UserGuide-DS40002186B.pdf)
 
-## Supply sizing
+## Conclusions
 
 - **5 V rail**. The 87.5 mA high estimate becomes 109.4 mA with a 25% reserve. This is below the 500 mA F2 rating and the regulator’s 1.5 A datasheet rating. Regulator capacity depends on cooling and operating conditions.
 - **9 V input**. Adding 10 mA for regulator ground current and 2 mA for D2 gives a 99.5 mA high input estimate. With reserve, the input requirement is 124.4 mA, about 1.12 W at 9 V. This is below the 250 mA F1 rating and leaves about 876 mA of rated adapter capacity.

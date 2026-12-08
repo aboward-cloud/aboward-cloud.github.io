@@ -1,6 +1,6 @@
-site_name: Zander Boward | EGR 304 Display Datasheet
-site_url: https://aboward-cloud.github.io/
-repo_url: https://github.com/aboward-cloud/aboward-cloud.github.io
+site_name: EGR 304 Data Sheet Template
+site_url: https://embedded-systems-design.github.io/EGR304DataSheetTemplate
+repo_url: https://github.com/embedded-systems-design/EGR304DataSheetTemplate
 edit_uri: edit/main/docs/
 theme:
   name: material
@@ -59,7 +59,11 @@ extra_javascript:
 not_in_nav: |
   static
   
-copyright: "Copyright &copy; 2026 Zander Boward"
+copyright: "Copyright &copy; 2025 team-name-here"
 
 extra:
   generator: false
+  social:
+    - icon: fontawesome/regular/file-code
+      link: /2025_fall
+      name: 2023 Site    
